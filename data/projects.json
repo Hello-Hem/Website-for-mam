@@ -1,0 +1,25 @@
+[
+    {
+        "id": "dummy-data-for-projects-1",
+        "title": "Project 1 - the dummy data 1",
+        "overview": "This is the project dummy data, that is being used to test the website page. So don't mind the content of this page and the overview. This will be updated as soon as we recieve the original data of the corresponding project. so, Stay tuned.",
+        "description": "This is a small dummy description of the project to be shown in the website projects page under each project this small description will be there.",
+        "award":{ 
+            "description": "so this is an award section, This section contains any awards recieved to the project with any images",
+            "image": "/images/profile1.jpg",
+            "caption": "This is a small little caption"
+        }
+    },
+
+    {
+        "id": "dummy-data-for-projects-2",
+        "title": "Project 2 - the dummy data 2",
+        "overview": "This is the project dummy data, that is being used to test the website page. So don't mind the content of this page and the overview. This will be updated as soon as we recieve the original data of the corresponding project. so, Stay tuned.",
+        "description": "This is a small dummy description of the project to be shown in the website projects page under each project this small description will be there.",
+        "award":{ 
+            "description": "so this is an award section, This section contains any awards recieved to the project with any images",
+            "image": "/images/profile1.jpg",
+            "caption": "This is a small little caption"
+        }
+    }
+]

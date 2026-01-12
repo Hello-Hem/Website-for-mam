@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hyperspectral-image-restoration",
+    "title": "Hyperspectral Image Restoration Guided by Joint Statistical Characterization of Noise",
+    "authors": [
+      "Hazique Aetesam", 
+      "Rimjhim"
+    ],
+    "journal": "IEEE Geoscience and Remote Sensing Letters",
+    "volume": 21,
+    "year": "2024",
+    "pages": "5",
+    "pdf": "/pdfs/Hyperspectral_Image_Restoration_Guided_by_Joint_Statistical_Characterization_of_Noise.pdf",
+    "data": null,
+    "abstract": "Images obtained from hyperspectral sensors provide visual details about the target area beyond the visible parts of the electromagnetic spectrum. However, the acquired 3-D datacube is corrupted by a combination of mixed Gaussian-impulse noise. In this letter, the problem is posed as the joint statistical characterization of this mixed noise scenario which is missing in the recent literature. We propose a dual-fidelity-based (l2 - and l1 -norms) automated parameter adjustment (Dual-FAPA) scheme for recovering hyperspectral images (HSIs) corrupted by the mixed noise. Total variation (TV) is used as the regularization term due to its noise removal and detail-preserving capability. To estimate the bounds on the aggregate expected absolute value (EAV) and variance under joint Gaussian and impulse noise, the objective function is remodeled as a constrained minimization problem whose solution aids in the automated …"
+  },
+  {
+    "id": "encircling-the-base-station",
+    "title": "Encircling the Base Station for Source Location Privacy in Wireless Sensor Networks ",
+    "authors": [
+      "Rimjhim", 
+      "Pradeep Kumar Roy", 
+      "Jyoti Prakash Singh"
+    ],
+    "journal": "3rd International Conference on Computational Systems and Information Technology for Sustainable Solutions (CSITSS)",
+    "volume": null,
+    "year": "2018",
+    "pages": "6",
+    "pdf": "/pdfs/Encircling_the_Base_Station_for_Source_Location_Privacy_in_Wireless_Sensor_Networks.pdf",
+    "data": null
+  }
+]

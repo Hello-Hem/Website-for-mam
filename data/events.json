@@ -1,0 +1,14 @@
+[
+    {
+        "id":"event-1",
+        "title": "dummy data of event 1",
+        "hosts": [
+            "host1",
+            "host2",
+            "host3"
+        ],
+        "dates":"2nd june 2025 to 5th june 2025",
+        "description": "This is a dummy description of the event 1, this data will be updated soon by the chance",
+        "image":"/images/profile1.jpg"
+    }
+]

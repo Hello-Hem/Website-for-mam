@@ -1,12 +1,22 @@
-export default function Events() {
-    return (
-        <>
-              <main>
-                <section className="content">
-                <h1 style={{ padding: "40px" }}>Students (Coming Soon)</h1>;
-    
-            </section>
-              </main>
-            </>
-    );
+import StudentCard from "./StudentCard";
+import students from "../../data/students.json";
+
+export default function Students({ params }) {
+
+  return (
+    <>
+      <main>
+          <h1>Students</h1>
+
+        <section className="student-item">
+
+          {students.map(std => (
+            <StudentCard key={std.id} student={std} />
+          ))}
+        </section>
+      </main>
+    </>
+  );
 }
+
+

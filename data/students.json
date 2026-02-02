@@ -1,0 +1,26 @@
+[
+    {
+        "id": "student-1",
+        "image":"/images/profile1.jpg",
+        "name": "Dummy Name 1",
+        "RollNo": "Roll-Number-1",
+        "Phone": "+91 1234567890",
+        "Email" : "example1@gmail.com"
+    },
+    {
+        "id": "student-2",
+        "image":"/images/profile1.jpg",
+        "name": "Dummy Name 2",
+        "RollNo": "Roll-Number-2",
+        "Phone": "+91 1234567890",
+        "Email" : "example2@gmail.com"
+    },
+    {
+        "id": "student-3",
+        "image":"/images/profile1.jpg",
+        "name": "Dummy Name 3",
+        "RollNo": "Roll-Number-3",
+        "Phone": "+91 1234567890",
+        "Email" : "example3@gmail.com"
+    }
+]

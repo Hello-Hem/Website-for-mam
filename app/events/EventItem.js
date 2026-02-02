@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 export default function EventItem({ event }){
     const {
         id,
@@ -12,12 +10,17 @@ export default function EventItem({ event }){
 
     return (
         <div className="event-item">
-            <Link
-                href={`/events/${event.id}`}
-                className="event-title"
-            >
-                {title}
-            </Link>
+            <h2 className="event-title">{title}</h2>
+            {image &&
+                (
+                    <img src={image} alt="image"></img>
+                )
+            }
+            <p className="event-hosts">Hosts: {hosts.join(", ")}</p>
+            <p className="event-hosts">{dates}</p>
+            <p className="event-description">{description}</p>
+            
+            
         </div>
     );
 }

@@ -1,8 +1,11 @@
+import News from "./components/News";
+
 export default function Home() {
   return (
     <div>
       <main>
         <section className="content">
+          <div className="new-container">
           <div>
             <h1>About me</h1>
 
@@ -25,7 +28,12 @@ export default function Home() {
               </strong>.
             </p>
           </div>
+          <div className="news">
+            <News />
+          </div>
+        </div>
         </section>
+        
       </main>
     </div>
   );

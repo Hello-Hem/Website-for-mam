@@ -4,6 +4,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import Banner from "./components/Banner";
 import Sidebar from "./components/Sidebar";
+import News from "./components/News";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -26,17 +27,12 @@ export default function RootLayout({ children }) {
       <body>
         <Header />
 
-        {/* Banner for all pages */}
         <Banner />
 
-        {/* Main two-column layout */}
         <main className="container two-column">
           <Sidebar />
 
-          {/* Page-specific content */}
-          <section className="content">
-            {children}
-          </section>
+          <section className="content">{children}</section>
         </main>
 
         <Footer />

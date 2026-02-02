@@ -29,7 +29,7 @@ export default function PublicationItem({ publication }) {
       <p className="publication-journal">
         {publication.journal}, vol. {volume}, {year}, pp. {pages}
       </p>
-
+      {publication.pdf && (
       <div className="publication-buttons">
         <a
           href={publication.pdf}
@@ -40,6 +40,8 @@ export default function PublicationItem({ publication }) {
           View PDF
         </a>
       </div>
+
+      )}
     </div>
   );
 }

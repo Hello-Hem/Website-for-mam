@@ -13,7 +13,7 @@ export default function Header() {
     { name: "Events", href: "/events" },
     { name: "Students", href: "/students" },
     { name: "CV", href: "/cv" },
-    { name: "Contact", href: "/contact" }
+    { name: "Hobbies", href: "/hobbies" }
   ];
 
   return (

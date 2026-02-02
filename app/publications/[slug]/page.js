@@ -49,8 +49,9 @@ export default async function PublicationDetail({ params }) {
               </a>
             </p>
           )}
-
-          <div className="publication-buttons">
+          
+          {publication.pdf && (
+            <div className="publication-buttons">
             <a
               href={publication.pdf}
               target="_blank"
@@ -59,6 +60,9 @@ export default async function PublicationDetail({ params }) {
             >
               View PDF
             </a>
+            
+          </div>
+          )}
 
             {publication.data && (
               <a
@@ -70,7 +74,6 @@ export default async function PublicationDetail({ params }) {
                 Data
               </a>
             )}
-          </div>
 
           {publication.abstract && (
                     <section>

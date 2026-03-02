@@ -6,7 +6,6 @@ export default function Projects({ params }) {
   return (
     <>
       <main>
-
         <section className="content">
           <h1>Projects</h1>
 

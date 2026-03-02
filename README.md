@@ -1,3 +1,11 @@
+First install all the dependencies using the the following command:
+
+```bash
+npm i
+#or
+npm install
+```
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
